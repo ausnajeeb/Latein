@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Royal Blue Tabula Latina tile with sleek rim for dark & light browser tabs -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1D4ED8" stroke="#60A5FA" stroke-width="1.5" />
+  <!-- Bold open Roman Tabula / Book silhouette in crisp white -->
+  <path
+    d="M10 15 C16.5 13 24.5 13 30 16.5 V48 C24.5 45 16.5 45 10 47 Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M54 15 C47.5 13 39.5 13 34 16.5 V48 C39.5 45 47.5 45 54 47 Z"
+    fill="#F1F5F9"
+  />
+  <!-- Warm gold bookmark ribbon / spine -->
+  <path d="M29.2 12 H34.8 V52 L32 48.5 L29.2 52 Z" fill="#FBBF24" />
+  <!-- Bold crisp 'T' on left page & clean lines on right page -->
+  <rect x="14" y="22" width="12" height="4" rx="1.2" fill="#1D4ED8" />
+  <rect x="18" y="23" width="4" height="14.5" rx="1.2" fill="#1D4ED8" />
+  <rect x="38" y="22" width="12" height="4" rx="1.2" fill="#1D4ED8" />
+  <rect x="38" y="29" width="12" height="3.8" rx="1.2" fill="#1D4ED8" />
+  <rect x="38" y="35.8" width="8.5" height="3.8" rx="1.2" fill="#1D4ED8" />
+</svg>

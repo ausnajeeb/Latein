@@ -1,0 +1,34 @@
+#separator:tab
+#html:false
+#deck column:1
+Benutzerdefiniertes Lernen	Rom	Roma, Romae		
+Benutzerdefiniertes Lernen	durch	per		
+Benutzerdefiniertes Lernen	Weg, Straße	via, viae		
+Benutzerdefiniertes Lernen	gehen, spazieren	ambulare, ambulo		
+Benutzerdefiniertes Lernen	viele	multi, multae, multa		
+Benutzerdefiniertes Lernen	viel: Adverb oder mit Genetiv	multum		
+Benutzerdefiniertes Lernen	Gebäude	aedificium, aedificii		
+Benutzerdefiniertes Lernen	sehen	videre, video		
+Benutzerdefiniertes Lernen	und: mitgeschrieben beim Nomen	-que (Gaiusque --> und Gaius)		
+Benutzerdefiniertes Lernen	berühmt, hell	clarus, clara, clarum		
+Benutzerdefiniertes Lernen	zeigen	monstrare, monstro		
+Benutzerdefiniertes Lernen	Schauspiel	spectaculum, spectaculi		
+Benutzerdefiniertes Lernen	dort	ibi		
+Benutzerdefiniertes Lernen	Statue	statua, statuae		
+Benutzerdefiniertes Lernen	Mann	vir, viri		
+Benutzerdefiniertes Lernen	Fragepartikel: zeigt durch das Verb, dass es eine Frage ist	-ne		
+Benutzerdefiniertes Lernen	sicherlich	certe		
+Benutzerdefiniertes Lernen	Forum; Marktplatz	forum, fori		
+Benutzerdefiniertes Lernen	römisch	Romanus, Romana, Romanum		
+Benutzerdefiniertes Lernen	Tempel	templum, templi		
+Benutzerdefiniertes Lernen	so	tam		
+Benutzerdefiniertes Lernen	Gott, Göttin	deus, dei, dea, deae		
+Benutzerdefiniertes Lernen	vor	ante (Akkusativ)		
+Benutzerdefiniertes Lernen	nach; hinter	post		
+Benutzerdefiniertes Lernen	nur	solum		
+Benutzerdefiniertes Lernen	zu, an, bei	ad (Akkusativ)		
+Benutzerdefiniertes Lernen	Rathaus	curia, curiae		
+Benutzerdefiniertes Lernen	Gefängnis	carcer, carceris		
+Benutzerdefiniertes Lernen	Basilika (Markt- und Gerichtshalle)	basilica, basilicae		
+Benutzerdefiniertes Lernen	Theater	theatrum, theatri		
+Benutzerdefiniertes Lernen	Amphitheater	amphitheatrum		

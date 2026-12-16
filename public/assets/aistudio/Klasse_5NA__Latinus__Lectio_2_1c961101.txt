@@ -1,0 +1,37 @@
+#separator:tab
+#html:false
+#deck column:1
+Klasse 5NA::Latinus::Lectio_2	Was?	quid?		
+Klasse 5NA::Latinus::Lectio_2	lehren, unterrichten	docere, doceo		
+Klasse 5NA::Latinus::Lectio_2	Wo?	ubi?		
+Klasse 5NA::Latinus::Lectio_2	schon	iam		
+Klasse 5NA::Latinus::Lectio_2	erwarten	exspectare, exspecto		
+Klasse 5NA::Latinus::Lectio_2	eintreten, betreten	intrare, intro		
+Klasse 5NA::Latinus::Lectio_2	sei/seid gegrüßt	salve/salvete		
+Klasse 5NA::Latinus::Lectio_2	Lehrer	magister, magistri		
+Klasse 5NA::Latinus::Lectio_2	lieben	amare, amo		
+Klasse 5NA::Latinus::Lectio_2	nicht nur - sondern auch	non solum - sed etiam		
+Klasse 5NA::Latinus::Lectio_2	auch, sogar	etiam		
+Klasse 5NA::Latinus::Lectio_2	Zunge; Sprache	lingua, linguae		
+Klasse 5NA::Latinus::Lectio_2	lateinisch	Latinus, latina, latinum		
+Klasse 5NA::Latinus::Lectio_2	griechisch	graecus, graeca, graecum		
+Klasse 5NA::Latinus::Lectio_2	Buch	liber, libri		
+Klasse 5NA::Latinus::Lectio_2	wie	quam		
+Klasse 5NA::Latinus::Lectio_2	schön, hübsch	pulcher, pulchra, pulchrum		
+Klasse 5NA::Latinus::Lectio_2	Wort	verbum, verbi		
+Klasse 5NA::Latinus::Lectio_2	mit sich, bei sich	secum		
+Klasse 5NA::Latinus::Lectio_2	denken	cogitare, cogito		
+Klasse 5NA::Latinus::Lectio_2	Bub	puer, pueri		
+Klasse 5NA::Latinus::Lectio_2	Mädchen	puella, puellae		
+Klasse 5NA::Latinus::Lectio_2	weil	quod		
+Klasse 5NA::Latinus::Lectio_2	Wer?	quis?		
+Klasse 5NA::Latinus::Lectio_2	haben	habere, habeo		
+Klasse 5NA::Latinus::Lectio_2	ansehen, betrachten	spectare, specto		
+Klasse 5NA::Latinus::Lectio_2	Auge	oculus, oculi		
+Klasse 5NA::Latinus::Lectio_2	dein	tuus, tua, tuum		
+Klasse 5NA::Latinus::Lectio_2	(er-)mahnen	monere, moneo		
+Klasse 5NA::Latinus::Lectio_2	zornig, entzürnt	iratus, irata, iratum		
+Klasse 5NA::Latinus::Lectio_2	Sprachlehrer	Grammaticus, grmamatici		
+Klasse 5NA::Latinus::Lectio_2	schrecklich	horrendus, horrenda, horrendum		
+Klasse 5NA::Latinus::Lectio_2	streng	severus, severa, severum		
+Klasse 5NA::Latinus::Lectio_2	falsch	falsus		

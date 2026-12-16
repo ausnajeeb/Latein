@@ -1,0 +1,38 @@
+#separator:tab
+#html:false
+#deck column:1
+Klasse 5NA::Latinus::Lectio_4	Von, über	de (Ablativ)		
+Klasse 5NA::Latinus::Lectio_4	Mit	cum (Ablativ)		
+Klasse 5NA::Latinus::Lectio_4	ohne	sine (Ablativ)		
+Klasse 5NA::Latinus::Lectio_4	Frau	femina, feminae		
+Klasse 5NA::Latinus::Lectio_4	Freude	gaudium, gaudii		
+Klasse 5NA::Latinus::Lectio_4	erzählen	narrare, narro		
+Klasse 5NA::Latinus::Lectio_4	Die Römer	Romani		
+Klasse 5NA::Latinus::Lectio_4	Menge, Vorrat	copia, copiae		
+Klasse 5NA::Latinus::Lectio_4	von, aus	ex, e (Ablativ)		
+Klasse 5NA::Latinus::Lectio_4	Land, Erde	terra, terrae		
+Klasse 5NA::Latinus::Lectio_4	Fremd	alienus, aliena, alienum		
+Klasse 5NA::Latinus::Lectio_4	kämpfen	pugnare, pugno		
+Klasse 5NA::Latinus::Lectio_4	töten	necare, neco		
+Klasse 5NA::Latinus::Lectio_4	gefallen	placere, placeo		
+Klasse 5NA::Latinus::Lectio_4	neu	novus, nova, novum 		
+Klasse 5NA::Latinus::Lectio_4	ein anderer	alius, alia, aliud 		
+Klasse 5NA::Latinus::Lectio_4	der eine- der andere	alius - alius 		
+Klasse 5NA::Latinus::Lectio_4	Schwert	gladius, gladii		
+Klasse 5NA::Latinus::Lectio_4	schließlich, endlich 	postremo		
+Klasse 5NA::Latinus::Lectio_4	besiegen; übertreffen	superare, supero		
+Klasse 5NA::Latinus::Lectio_4	wenn, falls 	si		
+Klasse 5NA::Latinus::Lectio_4	gut (Adverb)	bene		
+Klasse 5NA::Latinus::Lectio_4	Leben	vita, vitae		
+Klasse 5NA::Latinus::Lectio_4	schenken	donare, dono		
+Klasse 5NA::Latinus::Lectio_4	für	pro (Ablativ)		
+Klasse 5NA::Latinus::Lectio_4	sein, ihr (Possesivpronomen)	suus, sua, suum		
+Klasse 5NA::Latinus::Lectio_4	von	a, ab (Ablativ)		
+Klasse 5NA::Latinus::Lectio_4	vor (Ursache, Reihenfolge, Vergleich,...)	prae (Ablativ)		
+Klasse 5NA::Latinus::Lectio_4	und nicht 	neque / nec		
+Klasse 5NA::Latinus::Lectio_4	Gefangener	captivus, captivi		
+Klasse 5NA::Latinus::Lectio_4	Kaiser	Caesar, Caesaris		
+Klasse 5NA::Latinus::Lectio_4	Netz	reticulum, reticuli		
+Klasse 5NA::Latinus::Lectio_4	Bestie, wildes Tier	bestia, bestiae		
+Klasse 5NA::Latinus::Lectio_4	Gladiator; Schwertkämpfer	gladiator (Pl: -es), gladiatoris		
+Klasse 5NA::Latinus::Lectio_4	Netzkämpfer	retiarius, retiarii		

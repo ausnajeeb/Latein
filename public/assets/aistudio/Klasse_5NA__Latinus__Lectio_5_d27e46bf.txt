@@ -1,0 +1,47 @@
+#separator:tab
+#html:false
+#deck column:1
+Klasse 5NA::Latinus::Lectio_5	mir	mihi		
+Klasse 5NA::Latinus::Lectio_5	dir	tibi		
+Klasse 5NA::Latinus::Lectio_5	sich (Dativ)	sibi		
+Klasse 5NA::Latinus::Lectio_5	mich	me		
+Klasse 5NA::Latinus::Lectio_5	dich	te		
+Klasse 5NA::Latinus::Lectio_5	sich (Akkusativ)	se		
+Klasse 5NA::Latinus::Lectio_5	jemanden erfreuen	delectare, delecto		
+Klasse 5NA::Latinus::Lectio_5	..., nicht?	nonne		
+Klasse 5NA::Latinus::Lectio_5	ich	ego		
+Klasse 5NA::Latinus::Lectio_5	du	tu		
+Klasse 5NA::Latinus::Lectio_5	die Griechen	Graeci		
+Klasse 5NA::Latinus::Lectio_5	"so (= auf dieser Weise; so; ""ja"")"	ita		
+Klasse 5NA::Latinus::Lectio_5	er/sie sagt(e)	inquit		
+Klasse 5NA::Latinus::Lectio_5	etwa?	num?		
+Klasse 5NA::Latinus::Lectio_5	euer, eure	vester, vestra, vestrum		
+Klasse 5NA::Latinus::Lectio_5	auch (nachgestellt im Latein)	quoque (nachgestellt: etiam tu = tu quoque)		
+Klasse 5NA::Latinus::Lectio_5	uns im Dativ	nobis		
+Klasse 5NA::Latinus::Lectio_5	euch im Dativ	vobis		
+Klasse 5NA::Latinus::Lectio_5	unser, unsere	noster, nostra, nostrum		
+Klasse 5NA::Latinus::Lectio_5	in, auf (Frage: WO?)	in (Ablativ)		
+Klasse 5NA::Latinus::Lectio_5	Sinn, Geist	animus, animi		
+Klasse 5NA::Latinus::Lectio_5	vorhaben	in animo habere		
+Klasse 5NA::Latinus::Lectio_5	wir (Nom.); uns (Akk.)	nos		
+Klasse 5NA::Latinus::Lectio_5	ihr (Nom.); euch (Akk.)	vos		
+Klasse 5NA::Latinus::Lectio_5	wer von uns	quis nostrum		
+Klasse 5NA::Latinus::Lectio_5	wer von euch	quis vestrum		
+Klasse 5NA::Latinus::Lectio_5	mit uns	nobiscum		
+Klasse 5NA::Latinus::Lectio_5	mit euch	vobiscum		
+Klasse 5NA::Latinus::Lectio_5	in, nach; gegen (Frage: WOHIN?)	in (Akkusativ)		
+Klasse 5NA::Latinus::Lectio_5	bleiben	manere, maneo		
+Klasse 5NA::Latinus::Lectio_5	eilen	properare, propero		
+Klasse 5NA::Latinus::Lectio_5	Wasser	aqua, aquae		
+Klasse 5NA::Latinus::Lectio_5	wieder(um) (Adverb)	iterum		
+Klasse 5NA::Latinus::Lectio_5	keineswegs; nein (Adverb)	minime		
+Klasse 5NA::Latinus::Lectio_5	er erlaubt, es ist möglich	licet (NUR IN 3. Person!)		
+Klasse 5NA::Latinus::Lectio_5	Freizeit, Erholung, Ruhe	otium, otii		
+Klasse 5NA::Latinus::Lectio_5	unter(...hin) Frage: WOHIN?	sub (Akkusativ)		
+Klasse 5NA::Latinus::Lectio_5	unter; Frage: WO?	sub (Ablativ)		
+Klasse 5NA::Latinus::Lectio_5	jemanden erschrecken	terrere, terreo		
+Klasse 5NA::Latinus::Lectio_5	Thermen	thermae, thermarum		
+Klasse 5NA::Latinus::Lectio_5	Kaltwasserbad	frigidarium, frigidarii		
+Klasse 5NA::Latinus::Lectio_5	Warmbad	caldarium, caldarii		
+Klasse 5NA::Latinus::Lectio_5	Sportanlage	palaestra, palaestrae		
+Klasse 5NA::Latinus::Lectio_5	Bibliothek	bibliotheca, bibliothecae		

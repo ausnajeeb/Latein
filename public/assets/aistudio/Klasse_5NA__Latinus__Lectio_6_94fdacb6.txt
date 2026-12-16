@@ -1,0 +1,31 @@
+#separator:tab
+#html:false
+#deck column:1
+Klasse 5NA::Latinus::Lectio_6	Tochter	filia, filiae		
+Klasse 5NA::Latinus::Lectio_6	dennoch, trotzdem	tamen		
+Klasse 5NA::Latinus::Lectio_6	zwei	duo, duae, duo		
+Klasse 5NA::Latinus::Lectio_6	Sohn	filius, filii		
+Klasse 5NA::Latinus::Lectio_6	klein	parvus, parva, parvum		
+Klasse 5NA::Latinus::Lectio_6	wenig später	paulo post		
+Klasse 5NA::Latinus::Lectio_6	später	post (hier: plus Ablativ)		
+Klasse 5NA::Latinus::Lectio_6	sich nähern	appropinquare, appropinquo		
+Klasse 5NA::Latinus::Lectio_6	die Kinder	liberi, liberorum		
+Klasse 5NA::Latinus::Lectio_6	aber (nachgestellt)	autem (ego autem = sed ego)		
+Klasse 5NA::Latinus::Lectio_6	dann	deinde		
+Klasse 5NA::Latinus::Lectio_6	tragen, bringen	portare, porto		
+Klasse 5NA::Latinus::Lectio_6	Jahr	annus, anni		
+Klasse 5NA::Latinus::Lectio_6	Stadt	oppidum, oppidi		
+Klasse 5NA::Latinus::Lectio_6	erbauen	aedificare, aedifico		
+Klasse 5NA::Latinus::Lectio_6	herrschen, regieren	regnare, regno		
+Klasse 5NA::Latinus::Lectio_6	können	posse, possum		
+Klasse 5NA::Latinus::Lectio_6	sechs	sex		
+Klasse 5NA::Latinus::Lectio_6	zwölf	duodecim		
+Klasse 5NA::Latinus::Lectio_6	den Göttern	dis (deis)		
+Klasse 5NA::Latinus::Lectio_6	die Götter	di (dei = dii)		
+Klasse 5NA::Latinus::Lectio_6	dankbar; lieb, angenehm	gratus, grata, gratum		
+Klasse 5NA::Latinus::Lectio_6	sein	esse		
+Klasse 5NA::Latinus::Lectio_6	Hilfe	auxilium, auxilii		
+Klasse 5NA::Latinus::Lectio_6	einige	nonnulli, nonnullae, nonnulla		
+Klasse 5NA::Latinus::Lectio_6	großartig, prächtig	magnificus, magnifica, magnificum		
+Klasse 5NA::Latinus::Lectio_6	über; jenseits von	trans (Akkusativ)		
+Klasse 5NA::Latinus::Lectio_6	erobern	expugnare, expugno		

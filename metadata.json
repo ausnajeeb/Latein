@@ -1,0 +1,6 @@
+{
+  "name": "Tabula Latina",
+  "description": "Dein interaktives Latein-Grammatikstudio mit klaren Erklärungen, Merktricks, Baukästen und Übungen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

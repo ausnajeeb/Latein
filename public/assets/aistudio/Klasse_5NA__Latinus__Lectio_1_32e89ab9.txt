@@ -1,0 +1,36 @@
+#separator:tab
+#html:false
+#deck column:1
+Klasse 5NA::Latinus::Lectio_1	Schule	schola, scholae		
+Klasse 5NA::Latinus::Lectio_1	hier	hic		
+Klasse 5NA::Latinus::Lectio_1	sitzen	sedere, sedeo		
+Klasse 5NA::Latinus::Lectio_1	Freundin	amica, amicae		
+Klasse 5NA::Latinus::Lectio_1	mein	meus, mea, meum		
+Klasse 5NA::Latinus::Lectio_1	er/sie/es ist	est		
+Klasse 5NA::Latinus::Lectio_1	Schülerin	discipula, discipulae		
+Klasse 5NA::Latinus::Lectio_1	gut	bonus, bona, bonum		
+Klasse 5NA::Latinus::Lectio_1	immer	semper		
+Klasse 5NA::Latinus::Lectio_1	sie sind	sunt		
+Klasse 5NA::Latinus::Lectio_1	und	et		
+Klasse 5NA::Latinus::Lectio_1	Freund	amicus, amici		
+Klasse 5NA::Latinus::Lectio_1	aber; sondern	sed		
+Klasse 5NA::Latinus::Lectio_1	Schüler	discipulus, discipuli		
+Klasse 5NA::Latinus::Lectio_1	schlecht	malus, mala, malum		
+Klasse 5NA::Latinus::Lectio_1	froh, fröhlich	laetus, laeta, laetum		
+Klasse 5NA::Latinus::Lectio_1	oft	saepe		
+Klasse 5NA::Latinus::Lectio_1	lachen	ridere, rideo		
+Klasse 5NA::Latinus::Lectio_1	Warum?	cur		
+Klasse 5NA::Latinus::Lectio_1	jetzt, nun	nunc		
+Klasse 5NA::Latinus::Lectio_1	nicht	non		
+Klasse 5NA::Latinus::Lectio_1	Aufgabe	pensum, pensi		
+Klasse 5NA::Latinus::Lectio_1	groß	magnus, magna, magnum		
+Klasse 5NA::Latinus::Lectio_1	deshalb, daher	itaque		
+Klasse 5NA::Latinus::Lectio_1	freuen	gaudere, gaudeo		
+Klasse 5NA::Latinus::Lectio_1	lange (adverb)	diu		
+Klasse 5NA::Latinus::Lectio_1	arbeiten	laborare, laboro		
+Klasse 5NA::Latinus::Lectio_1	gern	libenter		
+Klasse 5NA::Latinus::Lectio_1	fragen	interrogare, interrogo		
+Klasse 5NA::Latinus::Lectio_1	antworten	respondere, respondeo		
+Klasse 5NA::Latinus::Lectio_1	dann, damals	tum/tunc		
+Klasse 5NA::Latinus::Lectio_1	schreien, brüllen	clamare, clamo		
+Klasse 5NA::Latinus::Lectio_1	loben	laudare, laudo		
